@@ -1,3 +1,5 @@
 _inspect/node_modules/
 _inspect/*.png
 _inspect/*.json
+
+.DS_Store
